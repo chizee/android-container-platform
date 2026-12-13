@@ -1,0 +1,6 @@
+version: "1"
+rules:
+  - base: master
+    upstream: MuhammadBilal005:master
+    mergeMethod: hardreset
+    mergeUnstable: true
